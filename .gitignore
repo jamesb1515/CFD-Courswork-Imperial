@@ -1,0 +1,10 @@
+# Microsoft Word documents
+*.doc
+*.docx
+*.docm
+*.dot
+*.dotx
+
+# Temporary lock files created when a Word file is open
+~$*.doc
+~$*.docx
